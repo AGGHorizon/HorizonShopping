@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+.idea/
+
+.DS_Store
+Thumbs.db
+
+*.keystore
+Directory.Build.targets

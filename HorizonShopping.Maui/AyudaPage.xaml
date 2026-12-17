@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="HorizonShopping.Maui.AyudaPage"
+    Title="Ayuda">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="22">
+
+            <!-- CABECERA -->
+
+            <Label
+                Text="Centro de ayuda"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Aprende a utilizar Horizon Shopping y descubre todas sus funciones."
+                FontSize="15"
+                HorizontalTextAlignment="Center"
+                Opacity="0.7" />
+
+            <!-- 1. PANTALLA PRINCIPAL -->
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="1. Pantalla principal"
+                    FontSize="21"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="La pantalla principal es el centro de tu lista de la compra. Desde aquí puedes acceder a tus secciones, consultar los productos y gestionar tu compra."
+                    FontSize="15" />
+
+                <Image
+                    Source="ayuda6.png"
+                    Aspect="AspectFit"
+                    HeightRequest="260" />
+
+                <Label
+                    Text="Las secciones aparecen en la parte superior. Desplázate horizontalmente para consultar las que tengas creadas."
+                    FontSize="14"
+                    Opacity="0.75" />
+
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Opacity="0.2" />
+
+            <!-- 2. SECCIONES -->
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="2. Gestionar secciones"
+                    FontSize="21"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Las secciones te permiten organizar los productos por categorías o establecimientos."
+                    FontSize="15" />               
+
+                <Label
+                    Text="Crear una sección"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Pulsa el botón + situado a la derecha de las secciones. Introduce el nombre que quieras y guarda la nueva sección."
+                    FontSize="15" />
+
+                <Image
+                    Source="ayuda7.png"
+                    Aspect="AspectFit"
+                    HeightRequest="260" />
+
+                <Label
+                    Text="Editar o eliminar una sección"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Mantén pulsada la sección que quieras modificar. Aparecerá un menú con las opciones Editar sección y Eliminar sección."
+                    FontSize="15" />
+
+                <Image
+                    Source="ayuda6.png"
+                    Aspect="AspectFit"
+                    HeightRequest="260" />
+
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Opacity="0.2" />
+
+            <!-- 3. PRODUCTOS -->
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="3. Gestionar productos"
+                    FontSize="21"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Para añadir productos, selecciona primero la sección donde quieres guardarlos y pulsa Añadir producto."
+                    FontSize="15" />
+
+                <Image
+                    Source="ayuda3.png"
+                    Aspect="AspectFit"
+                    HeightRequest="260" />
+
+                <Label
+                    Text="Puedes añadir varios productos en una misma operación, accediendo a +Añadir otro producto e indicando sus nombres y cantidades."
+                    FontSize="15" />
+
+                <Label
+                    Text="Los productos aparecen organizados dentro de su sección. Desde la lista puedes editar o eliminar cada producto."
+                    FontSize="15" />
+
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Opacity="0.2" />
+
+            <!-- 4. FINALIZAR COMPRA -->
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="4. Finalizar compra"
+                    FontSize="21"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Si realizas TODA la compra puedes utilizar el botón Finalizar compra para borrar todos los productos de todas las secciones."
+                    FontSize="15" />
+                <Label
+                    Text="Si deseas eliminar solo un producto, debes pulsar la X del producto que quieras eliminar."
+                    FontSize="15" />
+
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Opacity="0.2" />
+
+            <!-- 5. SINCRONIZACION -->
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="5. Compartir y sincronizar"
+                    FontSize="21"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Horizon Shopping permite compartir una misma lista entre dos dispositivos. Los cambios realizados en uno se sincronizan con el otro."
+                    FontSize="15" />
+
+                <Image
+                    Source="ayuda2.png"
+                    Aspect="AspectFit"
+                    HeightRequest="320" />
+
+                <Label
+                    Text="Paso 1. Generar un código"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="En el móvil que contiene la lista que quieres compartir, entra en Configuración y después en Sincronización. Pulsa Generar código."
+                    FontSize="15" />
+
+                <Label
+                    Text="El código tiene seis cifras y caduca a los 10 minutos."
+                    FontSize="15" />
+
+                <Label
+                    Text="Paso 2. Vincular el otro móvil"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="En el segundo dispositivo, entra también en Sincronización, introduce el código recibido y pulsa Vincular dispositivo."
+                    FontSize="15" />
+
+                <Label
+                    Text="Paso 3. Utilizar la lista compartida"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Una vez vinculados, ambos dispositivos utilizan la misma lista. Los productos y las secciones se mantienen sincronizados."
+                    FontSize="15" />
+
+                <Label
+                    Text="¿Qué ocurre si no hay Internet?"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="Puedes seguir utilizando la aplicación. Los cambios se guardan localmente y se envían cuando se recupera la conexión y se reanuda la sincronización."
+                    FontSize="15" />
+
+                <Label
+                    Text="Dejar de compartir"
+                    FontSize="17"
+                    FontAttributes="Bold" />
+
+                <Image
+                    Source="ayuda1.png"
+                    Aspect="AspectFit"
+                    HeightRequest="260" />
+
+                <Label
+                    Text="Desde el apartado Dispositivo actual puedes pulsar Dejar de vincular para dejar de compartir esa lista desde el dispositivo."
+                    FontSize="15" />
+
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Opacity="0.2" />
+
+            <!-- 6. APARIENCIA -->
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="6. Personalizar la apariencia"
+                    FontSize="21"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="En Configuración encontrarás el apartado Apariencia, desde donde puedes elegir el tema de color que prefieras para Horizon Shopping."
+                    FontSize="15" />
+
+                <Image
+                    Source="ayuda4.png"
+                    Aspect="AspectFit"
+                    HeightRequest="260" />
+
+            </VerticalStackLayout>
+
+            <!-- FINAL -->
+
+            <Label
+                Text="¡Gracias por utilizar Horizon Shopping!"
+                FontSize="18"
+                FontAttributes="Bold"
+                HorizontalTextAlignment="Center"
+                Margin="0,10,0,20" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
